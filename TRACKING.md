@@ -12,7 +12,9 @@
 
 - [x] [LeetCode 3736 — Minimum Moves to Equal Array Elements III](solutions/3736-minimum-moves-to-equal-array-elements-iii/README.md) — Easy · Array / Math · Maximum value and total sum
 
-**Solutions currently in this repository: 6**
+- [x] [LeetCode 3345 — Smallest Divisible Digit Product I](solutions/3345-smallest-divisible-digit-product-i/README.md) — Easy · Math / Enumeration · Check successive numbers and calculate digit product
+
+**Solutions currently in this repository: 7**
 
 ## Adding the next problem
 
