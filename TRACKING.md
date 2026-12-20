@@ -16,7 +16,9 @@
 
 - [x] [LeetCode 2856 — Minimum Array Length After Pair Removals](solutions/2856-minimum-array-length-after-pair-removals/README.md) — Medium · Array / Two Pointers / Greedy · Match smaller values from the first half with larger values from the second half
 
-**Solutions currently in this repository: 8**
+- [x] [LeetCode 237 — Delete Node in a Linked List](solutions/0237-delete-node-in-a-linked-list/README.md) — Medium · Linked List · Copy next node's value and bypass it
+
+**Solutions currently in this repository: 9**
 
 ## Adding the next problem
 
