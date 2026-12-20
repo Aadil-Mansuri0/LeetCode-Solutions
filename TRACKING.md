@@ -14,7 +14,9 @@
 
 - [x] [LeetCode 3345 — Smallest Divisible Digit Product I](solutions/3345-smallest-divisible-digit-product-i/README.md) — Easy · Math / Enumeration · Check successive numbers and calculate digit product
 
-**Solutions currently in this repository: 7**
+- [x] [LeetCode 2856 — Minimum Array Length After Pair Removals](solutions/2856-minimum-array-length-after-pair-removals/README.md) — Medium · Array / Two Pointers / Greedy · Match smaller values from the first half with larger values from the second half
+
+**Solutions currently in this repository: 8**
 
 ## Adding the next problem
 
