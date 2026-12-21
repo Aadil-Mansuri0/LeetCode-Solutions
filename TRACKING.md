@@ -18,7 +18,9 @@
 
 - [x] [LeetCode 237 — Delete Node in a Linked List](solutions/0237-delete-node-in-a-linked-list/README.md) — Medium · Linked List · Copy next node's value and bypass it
 
-**Solutions currently in this repository: 9**
+- [x] [LeetCode 876 — Middle of the Linked List](solutions/0876-middle-of-the-linked-list/README.md) — Easy · Linked List · Count nodes, then traverse to the middle
+
+**Solutions currently in this repository: 10**
 
 ## Adding the next problem
 
