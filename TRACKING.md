@@ -20,7 +20,9 @@
 
 - [x] [LeetCode 876 — Middle of the Linked List](solutions/0876-middle-of-the-linked-list/README.md) — Easy · Linked List · Count nodes, then traverse to the middle
 
-**Solutions currently in this repository: 10**
+- [x] [LeetCode 19 — Remove Nth Node From End of List](solutions/0019-remove-nth-node-from-end-of-list/README.md) — Medium · Linked List · Count length, then unlink target node
+
+**Solutions currently in this repository: 11**
 
 ## Adding the next problem
 
